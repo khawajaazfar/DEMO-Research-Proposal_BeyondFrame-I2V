@@ -2,7 +2,7 @@
 
 **Single-image-to-video generation with scene expansion and object insertion**
 
-[Read the research proposal (PDF)](proposal/BeyondFrame-I2V.pdf) · [View the architecture](Assets/architecture.png) · [View the concept illustration](Assets/conceptual.png)
+[Read the research proposal (PDF)](Proposal/BeyondFrame-I2V.pdf) · [View the architecture](Assets/architecture.png) · [View the concept illustration](Assets/conceptual.png)
 
 **Project status:** Research proposal. Implementation and experimental validation are pending.
 
