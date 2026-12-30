@@ -2,7 +2,7 @@
 
 **Single-image-to-video generation with scene expansion and object insertion**
 
-[Read the research proposal (PDF)](proposal/BeyondFrame-I2V.pdf) · [View the architecture](assets/architecture.png) · [View the concept illustration](assets/conceptual_example.png)
+[Read the research proposal (PDF)](proposal/BeyondFrame-I2V.pdf) · [View the architecture](Assets/architecture.png) · [View the concept illustration](Assets/conceptual.png)
 
 **Project status:** Research proposal. Implementation and experimental validation are pending.
 
@@ -12,7 +12,7 @@ Imagine a photograph of a lake. A user asks for a wider view and a red sailboat 
 
 BeyondFrame-I2V investigates whether a pretrained image-to-video diffusion model can generate that sequence from one image and a text prompt. Users can optionally specify bounding boxes or a trajectory to guide where the object appears and how it moves.
 
-![A lake image expands on both sides. Three illustrated frames show a red sailboat crossing the original field of view.](assets/conceptual_example.png)
+![A lake image expands on both sides. Three illustrated frames show a red sailboat crossing the original field of view.](Assets/conceptual.png)
 
 *Concept illustration. The dashed lines mark the original image boundaries. The sequence illustrates the intended behavior. No model outputs are shown.*
 
@@ -24,7 +24,7 @@ The main challenge is deciding what should stay fixed and what should change. Th
 
 ## Proposed architecture
 
-![BeyondFrame-I2V architecture showing the input image and user controls, layout planner, reference features, video denoiser, output frames, and training objective.](assets/architecture.png)
+![BeyondFrame-I2V architecture showing the input image and user controls, layout planner, reference features, video denoiser, output frames, and training objective.](Assets/architecture.png)
 
 The proposed system uses a mostly frozen video diffusion backbone. The two candidates are [Stable Video Diffusion](https://arxiv.org/abs/2311.15127) and [DynamiCrafter](https://arxiv.org/abs/2310.12190). The final choice will depend on available compute and the suitability of the released weights.
 
@@ -69,8 +69,4 @@ The main test is whether the proposed method improves temporal consistency and o
 
 The [full proposal](proposal/BeyondFrame-I2V.pdf) includes the literature review, experimental design, and bibliography.
 
-## Author
-
-**[Khawaja Azfar Asif](https://github.com/khawajaazfar)**  
-MS Data Science, Information Technology University, Lahore
 
